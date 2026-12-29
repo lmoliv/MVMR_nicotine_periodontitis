@@ -11,7 +11,7 @@ All analyses use publicly available summary statistics. No individual-level data
 | Nicotine metabolite ratio (NMR) | Buchwald et al., 2021 | GWAS Catalog GCST009971 (downloaded by `00_setup_functions.R`) |
 | Cigarettes per day (CPD) | GSCAN 2019, Liu et al., 2019, without 23andMe | IEU OpenGWAS `ieu-b-25` (queried through the API) |
 | CPD, sensitivity analysis | Instrument set harmonized by Burke et al., 2025 | [chloeeburke/NicDep_MVMR](https://github.com/chloeeburke/NicDep_MVMR) (downloaded by `00_setup_functions.R`) |
-| Periodontitis-diagnosis, CPI-binary, CPI-continuous | FinnGen R11, Salminen et al., 2025 | [TO CHECK: source]; place the three files in `data/` |
+| Periodontitis-diagnosis, CPI-binary, CPI-continuous | FinnGen R11, Salminen et al., 2025 | [summary_statistics_periodontitis.zip](https://storage.googleapis.com/fg-publication-green-public/F_2023_026_20250625/summary_statistics_periodontitis.zip), released with Salminen et al. (2025); unzip and place the three files in `data/`|
 
 ## Scripts
 
